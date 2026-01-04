@@ -1,0 +1,122 @@
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.grid {
+    display: grid;
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.justify-content-start {
+    justify-content: flex-start;
+}
+
+.justify-content-end {
+    justify-content: flex-end;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-content-spacebetween {
+    justify-content: space-between;
+}
+
+.align-items-start {
+    align-items: flex-start;
+}
+
+.align-items-end {
+    align-items: flex-end;
+}
+
+.b-radius-10 {
+    border-radius: 10px;
+}
+
+.limit-row-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hide {
+    display: none;
+}
+
+.show {
+    display: block;
+}
+
+[data-bg-scheme="dark"] {
+    color: #fff;
+}
+
+[data-bg-scheme="light"] {
+    color: #303134;
+}
+
+@media only screen and (min-width: $breakpoint-sm) {
+    .sm-text-center {
+        text-align: center;
+    }
+
+    .sm-text-right {
+        text-align: right;
+    }
+
+    .sm-hide {
+        display: none;
+    }
+
+    .sm-break {
+        display: block;
+    }
+}
+
+@media only screen and (min-width: $breakpoint-md) {
+    .md-break {
+        display: block;
+    }
+
+    .md-text-center {
+        text-align: center;
+    }
+
+    .md-gap-x-15 {
+        column-gap: 15px;
+    }
+
+    .md-gap-x-30 {
+        column-gap: 30px;
+    }
+    
+    .md-gap-x-50 {
+        column-gap: 50px;
+    }
+
+    .md-justify-content-center {
+        justify-content: center;
+    }
+}
+
+@media only screen and (min-width: $breakpoint-xl) {
+    body .xl-hide {
+        display: none;
+    }
+
+    body .xl-show {
+        display: block;
+    }
+
+    body .xl-show-inline {
+        display: inline;
+    }
+
+    body .xl-show-inlineblock {
+        display: inline-block;
+    }
+}

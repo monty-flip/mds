@@ -1,0 +1,61 @@
+.fp-loop-podcasts {
+    .item {
+        margin-bottom: 7px;
+        padding: 15px 22px 15px 15px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        transition: background-color 0.5s;
+
+        .fp-mask {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+        }
+
+        .fp-episode-title {
+            font-size: 10px;
+        }
+
+        .fp-content, .fp-btn-play {
+            z-index: 1;
+        }
+    }
+}
+
+.fp-btn-play {
+    &::after {
+        content: '▶';
+        width: 40px;
+        height: 40px;
+        border: 1px solid #000;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #000;
+        font-size: 12px;
+        padding-left: 3px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-loop-podcasts {
+        .item {
+            .fp-mask {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    }
+
+    .fp-mod-latest-podcasts {
+        margin-top: auto;
+
+        .fp-header {
+            .fp-title-1 {
+                margin-left: 15px;
+            }
+        }
+    }
+}

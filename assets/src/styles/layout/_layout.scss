@@ -1,0 +1,145 @@
+@import 'header.scss';
+@import 'grid.scss';
+@import 'single.scss';
+@import 'footer.scss';
+@import 'animations.scss';
+
+.site-archive,
+.site-single-post {
+    padding-top: 100px;
+}
+
+
+body.privacy-policy,
+body.cookie-policy,
+body.terms-of-use,
+body.page-id-56 {
+    .site-main {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+}
+
+body.spacing-top-1 {
+    .site-main {
+        padding-top: 95px;
+    }
+}
+
+body.spacing-top-2 {
+    .site-main {
+        padding-top: 50px;
+    }
+}
+
+.spacing-left-1 {
+    padding-left: 15px;
+}
+
+.fp-mask-filled-1 {
+    position: relative;
+    overflow: hidden;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.fp-mask-video-filled-1 {
+    position: relative;
+    overflow: hidden;
+    
+    video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.hover-opacity {
+    transition: all 0.3s;
+    &:hover {
+        opacity: 0.6;
+    }
+}
+
+.block-to-see {
+    opacity: 0;
+    transition: all 0.5s ease;
+
+    &.seen {
+        opacity: 1;
+    }
+}
+
+body.cookie-policy,
+body.privacy-policy,
+body.terms-of-use {
+    .entry-content a {
+        overflow-wrap: break-word;
+        text-decoration: underline;
+    }
+}
+
+.fp-hover-underline-1 {
+    position: relative;
+    &::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        transform: scaleX(0);
+        border-radius: 5px;
+        height: 0.05em;
+        bottom: 2px;
+        left: 0;
+        background: currentcolor;
+        transform-origin: bottom right;
+        transition: transform 0.25s ease-out;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+    }
+}
+
+@media screen and (min-width: 1099px) {
+    // .site-main {
+    //     padding-top: 80px;
+    // }
+
+    body.home {
+        .site-main {
+            padding-top: 0;
+        }
+    }
+
+    .site-archive,
+    .site-single-post {
+        padding-top: 180px;
+    }
+
+    body.privacy-policy,
+    body.cookie-policy,
+    body.terms-of-use,
+    body.page-id-56 {
+        .site-main {
+            padding-top: 150px;
+            padding-bottom: 60px;
+        }
+    }
+
+    body.spacing-top-1 {
+        .site-main {
+            padding-top: 300px;
+        }
+    }
+
+    body.spacing-top-2 {
+        .site-main {
+            padding-top: 95px;
+        }
+    }
+}

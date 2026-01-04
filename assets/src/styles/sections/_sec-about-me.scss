@@ -1,0 +1,54 @@
+.fp-sec-about-me {
+    .fp-mask {
+        height: 400px;
+        border-radius: 12px;
+    }
+}
+
+.fp-about-profile {
+    row-gap: 15px;
+
+    .fp-col {
+        height: 300px;
+        padding: 40px 25px;
+        border-radius: 12px;
+        flex-direction: column;
+
+        .fp-text {
+            margin-top: auto;
+        }
+    }
+
+    .fp-col-1 {
+        background: #FCEBC6;
+    }
+
+    .fp-col-2 {
+        background: #B7DCCB;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-sec-about-me {
+        .fp-col-first {
+            flex-direction: column;
+        }
+
+        .fp-mask {
+            width: 100%;
+            // height: calc(100vh - 50px);
+            height: 760px;
+        }
+    }
+
+    .fp-about-profile { 
+        row-gap: 0;
+        margin-top: auto;
+
+        .fp-col {
+            height: 380px;
+            padding: 42px 27px;
+            border-radius: 25px;
+        }
+    }
+}

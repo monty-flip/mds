@@ -1,0 +1,132 @@
+<?php
+/**
+ * Taxonomy Monthly Issues
+ * @package seema
+ */
+
+get_header();
+?>
+
+<?php
+function mi_month_to_num( $name ) {
+    static $map = [
+        'january'=>1,'february'=>2,'march'=>3,'april'=>4,'may'=>5,'june'=>6,
+        'july'=>7,'august'=>8,'september'=>9,'october'=>10,'november'=>11,'december'=>12,
+    ];
+    $k = strtolower(trim($name));
+    return $map[$k] ?? null;
+}
+
+$terms = get_terms([
+    'taxonomy'   => 'monthly-issues',
+    'hide_empty' => false,
+]);
+
+$latest_term  = null;
+$latest_stamp = 0;
+
+if ( ! is_wp_error($terms) && $terms ) {
+    foreach ( $terms as $term ) {
+        if ( preg_match('~^([a-z]+)-(\d{4})$~i', $term->slug, $m) ) {
+            $month = mi_month_to_num($m[1]);
+            $year  = (int) $m[2];
+            if ( $month && $year >= 1900 && $year <= 2100 ) {
+                $ts = mktime(0, 0, 0, $month, 1, $year);
+                if ( $ts > $latest_stamp ) {
+                    $latest_stamp = $ts;
+                    $latest_term  = $term;
+                }
+            }
+        }
+    }
+}
+
+$cover_img = $latest_term ? get_field('featured_image', 'term_' . $latest_term->term_id) : '';
+$issue_name = $latest_term ? $latest_term->name : '';
+?>
+
+
+	<main id='primary' class="site-main">
+
+        <section class="fp-sec-new-issue-articles">
+            <div class="fp-inner">
+
+                <div class="fp-btn-toc-wrap"><div class="fp-btn-toc uppercase fp-tr-nav-toc">Table of Contents</div></div>
+
+                <div class="fp-mod-slider-new-issue-articles-wrap custom-padding-left">
+
+                    <aside class="fp-sidebar-issue-name">
+                        <div class="fp-issue-name uppercase"><div class="fp-rotate"><?php echo $issue_name; ?></div></div>
+
+                        <div class="fp-nav fp-nav-new-issue-articles">
+                            <div class="fp-arrow fp-next">next</div>
+                            <div class="fp-arrow fp-prev">prev</div>
+                        </div>
+                    </aside>
+
+                    <div class="fp-mod-slider-new-issue-articles">
+
+                        <div class="item item-new-issue">
+                            <div class="fp-mask">
+                                <?php if ( ! empty($cover_img) ) : ?>
+                                    <img src="<?php echo esc_url($cover_img); ?>" alt="<?php echo esc_attr($latest_term ? $latest_term->name : ''); ?>">
+                                <?php else : ?>
+                                    <div class="no-cover">No cover</div>
+                                <?php endif; ?>
+                            </div>
+                        </div>
+
+                        <?php
+                        if ( $latest_term ) {
+                            $articles = new WP_Query([
+                                'post_type'      => 'post',
+                                'posts_per_page' => 5,
+                                'orderby'        => 'date',
+                                'order'          => 'DESC',
+                                'tax_query'      => [
+                                    [
+                                        'taxonomy' => 'monthly-issues',
+                                        'field'    => 'term_id',
+                                        'terms'    => $latest_term->term_id,
+                                    ],
+                                ],
+                            ]);
+
+                            if ( $articles->have_posts() ) : ?>
+                                <div class="fp-loop-latest-articles">
+                                    <?php while ( $articles->have_posts() ) : $articles->the_post(); 
+                                        $categories = get_the_category();
+                                        $first_cat  = $categories ? $categories[0]->name : '';
+                                        $subtitle   = get_field('subtitle');
+                                        $thumb      = get_the_post_thumbnail_url(get_the_ID(), 'large');
+                                    ?>
+                                        <div class="item">
+                                            <div class="fp-meta">
+                                                <div class="fp-cat uppercase"><?php echo esc_html($first_cat); ?></div>
+                                                <div class="fp-article-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></div>
+                                                <div class="fp-subtitle">Subtitle</div>
+                                                <div class="fp-excerpt"><?php echo esc_html(get_the_excerpt()); ?></div>
+                                            </div>
+                                            <div class="fp-mask">
+                                                <?php if ( $thumb ) : ?>
+                                                    <img src="<?php echo esc_url($thumb); ?>" alt="<?php the_title_attribute(); ?>">
+                                                <?php endif; ?>
+                                            </div>
+                                        </div>
+                                    <?php endwhile; ?>
+                                </div>
+                            <?php 
+                            endif;
+                            wp_reset_postdata();
+                        }
+                        ?>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+	</main><!-- #main -->
+
+<?php
+get_footer();

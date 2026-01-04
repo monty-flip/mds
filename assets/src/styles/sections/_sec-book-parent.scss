@@ -1,0 +1,21 @@
+.fp-sec-hero-book-parent {
+    .fp-mask {
+        height: 350px;
+        img {
+            border-radius: 20px;
+        }
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-sec-hero-book-parent {
+        .fp-inner {
+            height: 100vh;
+        }
+
+        .fp-mask {
+            width: 530px;
+            height: 650px;
+        }
+    }
+}

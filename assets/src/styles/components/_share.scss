@@ -1,0 +1,64 @@
+.fp-share-popup {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    padding: 10px;
+    z-index: 1000;
+}
+  
+.fp-share-option {
+    display: flex;
+    align-items: center;
+    padding: 15px 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+  }
+  
+  .fp-share-option:hover {
+    background-color: #f7f7f7;
+  }
+  
+  .fp-share-icon {
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    margin-right: 10px;
+  }
+  
+  .fp-share-icon img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .fp-share-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+.fp-meta {
+    position: relative;
+}
+  
+/* Copy notification */
+.fp-copy-notification {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 4px;
+    z-index: 1001;
+    font-size: 14px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}

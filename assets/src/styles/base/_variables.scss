@@ -1,0 +1,39 @@
+// Colors
+$white-color: #fff;
+$primary-color: #4B7635;
+$main-color: #15191A;
+
+.c-white {
+    color: #fff;
+}
+
+
+// Fonts
+$font-family: 'Poppins';
+$font-size-base: 16px;
+$line-height-base: 1.5;
+
+$container-padding: 24px;
+
+// Breakpoints
+$breakpoint-sm: 735px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1199px;
+$breakpoint-xl: 1441px;
+
+// $breakpoints: (
+//     sm: 735px,
+//     md: 992px,
+//     lg: 1199px,
+//     xl: 1441px
+// );
+
+// @mixin media($breakpoint) {
+//     @media screen and (min-width: map-get($breakpoints, $breakpoint)) {
+//         @content;
+//     }
+// }
+
+// Global
+$overlay-bg: rgba(137, 131, 126, 0.8);
+$blur-effect: 15px;

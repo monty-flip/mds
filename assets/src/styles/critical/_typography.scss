@@ -1,0 +1,255 @@
+@font-face {
+    font-family: 'Winterlady';
+    src: url('/wp-content/themes/mds/assets/fonts/Winterlady.woff2') format('woff2'),
+        url('/wp-content/themes/mds/assets/fonts/Winterlady.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+$font-stack: (
+    main: ("Montserrat, sans-serif"),
+    heading: ("freight-big-pro"),
+    extra: ("Winterlady"),
+    extra2: ("Winterlady"),
+);
+
+%fp-font-base {
+    font-family: map-get($font-stack, main);
+}
+
+%fp-font-heading-base {
+    font-family: map-get($font-stack, heading);
+    font-weight: 300;
+    line-height: 1.15;
+}
+
+.fp-font-main {
+    @extend %fp-font-base;
+}
+
+.fp-font-heading {
+    @extend %fp-font-heading-base;
+}
+
+.fp-heading {
+    @extend %fp-font-heading-base;
+    // color: #192F5F;
+}
+
+.fp-font-extra {
+    font-family: map-get($font-stack, extra);
+}
+
+.fp-font-extra-2 {
+    font-family: map-get($font-stack, extra2);
+}
+
+$heading-sizes: (
+    1: (size: 60px, line-height: 1.15),
+    2: (size: 48px, line-height: 1.05),
+    3: (size: 44px, line-height: 1.05),
+    4: (size: 36px, line-height: 1.07),
+    5: (size: 28px, line-height: 1.2),
+    6: (size: 26px, line-height: 1.2),
+    7: (size: 24px, line-height: 1.1),
+    8: (size: 22px, line-height: 1.2),
+    9: (size: 20px, line-height: 1.2)
+);
+
+@each $index, $value in $heading-sizes {
+    .fp-heading-#{$index} {
+        font-size: map-get($value, size);
+        line-height: map-get($value, line-height);
+    }
+}
+
+.fp-heading-54px {
+    font-size: 54px;
+}
+
+.fp-heading-72px {
+    font-size: 72px;
+}
+
+.fp-title-1 {
+    font-size: 19px;
+}
+
+.fp-title-2 {
+    font-size: 13px;
+}
+
+.fp-title-3 {
+    font-size: 11px;
+}
+
+.fp-subtitle-1 {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #000;
+}
+
+.fp-title-gradient-1 {
+    background: linear-gradient(180deg, #EDE4CD 0%, #CEBE7B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fp-quote-1 {
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+[data-bg-scheme="dark"] {
+    .fp-subtitle-1 {
+        color: #fff;
+    }
+}
+
+.fp-link {
+    text-decoration: underline;
+}
+
+.fp-link-2 {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fp-text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+$text-sizes: (
+    '2xl': (size: 19px, line-height: 1.5),
+    xl: (size: 18px, line-height: 1.5),
+    lg: (size: 17px, line-height: 1.5),
+    base: (size: 16px, line-height: 1.5),
+    sm: (size: 15px, line-height: 1.5),
+    xs: (size: 14px, line-height: 1.45),
+    xxs: (size: 13px, line-height: 1.4),
+    xxxs: (size: 12px, line-height: 1.4)
+);
+
+@each $key, $value in $text-sizes {
+    .fp-text-#{$key} {
+        font-size: map-get($value, size);
+        line-height: map-get($value, line-height);
+    }
+}
+
+p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.entry-content ul.fp-list-1 {
+    font-size: 13px;
+    font-weight: 400;
+    li {
+        margin-bottom: 7px;
+    }
+}
+
+
+.entry-content ul.fp-list-2 {
+    font-size: 16px;
+    font-weight: 400;
+    li {
+        margin-bottom: 10px;
+    }
+}
+
+.entry-content ul.fp-list-3 {
+    font-size: 16px;
+    font-weight: 400;
+    li {
+        line-height: 1.3;
+        margin-bottom: 6px;
+    }
+}
+
+.entry-content ul.fp-list-4 {
+    font-size: 16px;
+    font-weight: 400;
+    li {
+        line-height: 1.3;
+        margin-bottom: 3px;
+    }
+}
+
+ul.fp-list-5 {
+    font-size: 16px;
+    font-weight: 400;
+    list-style-type: disc;
+    margin-left: 15px;
+    li {
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+}
+
+body.terms-of-use {
+    .entry-content ol {
+        font-size: 16px;
+    }
+}
+
+$font-weights: (200, 300, 400, 500, 600, 700);
+@each $weight in $font-weights {
+    .fweight-#{$weight} {
+        font-weight: $weight;
+    }
+}
+
+$line-heights: (
+    none: 1,
+    tight: 1.25,
+    snug: 1.375,
+    normal: 1.56,
+    relaxed: 1.625
+);
+
+@each $name, $value in $line-heights {
+    .leading-#{$name} {
+        line-height: $value;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    $heading-sizes: (
+        1: (size: 88px, line-height: 1.1),
+        2: (size: 70px, line-height: 1.1),
+        3: (size: 66px, line-height: 1.03),
+        4: (size: 56px, line-height: 1.05),
+        5: (size: 40px, line-height: 1.2),
+        6: (size: 36px, line-height: 1.1),
+        7: (size: 34px, line-height: 1.05),
+        8: (size: 30px, line-height: 1.3),
+        9: (size: 26px, line-height: 1.2)
+    );
+    
+    @each $index, $value in $heading-sizes {
+        .sm-fp-heading-#{$index} {
+            font-size: map-get($value, size);
+            line-height: map-get($value, line-height);
+        }
+    }
+
+    .sm-fp-heading-34px {
+        font-size: 34px;
+    }
+
+    .sm-fp-heading-58px {
+        font-size: 58px;
+    }
+
+    .sm-fp-heading-82px {
+        font-size: 82px;
+    }
+}

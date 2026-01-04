@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="103.813" height="30.302" viewBox="0 0 103.813 30.302">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2725" data-name="Rectangle 2725" width="103.812" height="30.301" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Group_14070" data-name="Group 14070" opacity="0.9">
+    <path id="Path_1234" data-name="Path 1234" d="M388.221,75h4.694v15.15h-3.478V79.96l-4.45,10.188-4.684-10.2v10.2h-3.246V75h4.64l3.345,7.841Z" transform="translate(-338.972 -67.423)" fill="#fff"/>
+    <path id="Path_1235" data-name="Path 1235" d="M551.18,75v15.15h8.742V87.58h-5.353V83.726H559.7V81.133h-5.132V77.657h5.353V75Z" transform="translate(-495.507 -67.423)" fill="#fff"/>
+    <g id="Group_1496" data-name="Group 1496" transform="translate(0 0)">
+      <g id="Group_1495" data-name="Group 1495" clip-path="url(#clip-path)">
+        <path id="Path_1236" data-name="Path 1236" d="M766.8,80.648a8.171,8.171,0,0,0,12.087,7.134V84.536c-4.772,3.343-8.926-.008-8.857-3.758a5.006,5.006,0,0,1,4.962-5.048,4.658,4.658,0,0,1,3.9,1.476V73.831c-4.481-2.655-12.087.267-12.087,6.818" transform="translate(-689.349 -65.496)" fill="#fff"/>
+        <rect id="Rectangle_2724" data-name="Rectangle 2724" width="3.222" height="15.004" transform="translate(90.97 7.721)" fill="#fff"/>
+        <path id="Path_1237" data-name="Path 1237" d="M939.464,83.616l4.869-6.847H940.57L935.746,83.6l5.6,8.137h3.7Z" transform="translate(-841.229 -69.015)" fill="#fff"/>
+        <path id="Path_1238" data-name="Path 1238" d="M652.637,75v15.15h3.4V82.008l5.621,8.139h3.625l-4.45-6.361a4.185,4.185,0,0,0,2.732-4.238A4.753,4.753,0,0,0,658.6,75Zm3.4,2.521h1.484c2.51,0,2.643,1.641,2.643,2.253a2.224,2.224,0,0,1-2.275,2.167h-1.853Z" transform="translate(-586.716 -67.422)" fill="#fff"/>
+        <path id="Path_1239" data-name="Path 1239" d="M7.575,7.576a7.576,7.576,0,0,1,15.151,0Zm0,15.15a7.576,7.576,0,0,1,7.576-7.576A7.575,7.575,0,0,1,7.575,7.576a7.575,7.575,0,0,0,0,15.15m0,0a7.576,7.576,0,0,0,15.151,0Zm7.576-7.576a7.575,7.575,0,0,1,7.576,7.576,7.575,7.575,0,1,0,0-15.15,7.574,7.574,0,0,1-7.576,7.575" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+// Colors
+$black: #000;
+$white: #FFF;
+$yellow: yellow;
+$cod-gray: #191919;
+$kournikova: #FFDF75;
+$seashell: #F1F1F1;
+$mystic: #E4EAEE;
+$ecru-white: #FBFAF5;
+$barley-white: #FFF2D0;
+$bon-jour: #EBEAEB;
+$dawn-pink: #F5EEEA;
+$thatch: #B8A398;
+$dove-gray: #707070;
+
+// New Interface
+$scorpion: #5A5A5A;
+$silver: #BBBBBB;
+$catskill-white: #FBFCFD;
+$oslo-gray: #86888C;
+$dove-gray: #616161;
+$athens-gray: #F1F3F6;
+$tundora: #464646;
+$alabaster: #F8F8F8;
+$alto: #CFCFCF;
+$gallery: #EEEEEE;
+$mine-shaft: #202020;
+$zest: #E27526;
+$tea-green: #BFEAB5;
+$vida-loca: #61991E;
+$wild-blue-yonder: #8095B5;
+$spring-leaves: #5E9564;
+$green-white: #ECF0E8;
+
+.c-zest {
+  color: $zest;
+}
+
+$colors: (
+    "black": $black,
+    "white": $white,
+    "cod-gray": $cod-gray,
+    "kournikova": $kournikova,
+    "seashell": $seashell,
+    "mystic": $mystic,
+    "ecru-white": $ecru-white,
+    "barley-white": $barley-white,
+    "bon-jour": $bon-jour,
+    "dawn-pink": $dawn-pink,
+    "thatch": $thatch,
+    "tea-green": $tea-green,
+    "green-white": $green-white
+);
+
+// Bacground color classes
+@each $name, $hexa in $colors {
+    .bg-#{$name} {
+      background-color: #{$hexa};
+    }
+}
+
+// $wrap: 73%;
+
+// Breakpoints
+$breakpoint-desktop-large: 1500px;
+$breakpoint-desktop: 1200px;
+$breakpoint-laptop: 992px;
+$breakpoint-tablet: 767px;
+$breakpoint-mobile: 568px;

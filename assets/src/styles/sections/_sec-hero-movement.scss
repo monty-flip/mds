@@ -1,0 +1,86 @@
+.fp-sec-hero-movement {
+    .fp-inner {
+        height: 350px;
+        justify-content: end;
+    }
+
+    .fp-heading {
+        margin-bottom: 20%;
+        color: #585858;
+
+        .fp-part-1 {
+            margin-left: 15%;
+            font-size: 50px;
+        }
+
+        .fp-part-2 {
+            margin-top: -6%;
+            font-size: 90px;
+        }
+    }
+
+    .fp-mask {
+        max-width: 200px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-sec-hero-movement {
+        
+        .fp-inner {
+            height: calc(100vh - 100px);
+        }
+
+        .fp-heading {
+            margin-bottom: 6%;
+            .fp-part-1 {
+                font-size: 120px;
+            }
+
+            .fp-part-2 {
+                margin-top: -8%;
+                font-size: 250px;
+            }
+        }
+
+        .fp-mask {
+            max-width: 420px;
+        }
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .fp-sec-hero-movement {
+        .fp-heading {
+            .fp-part-1 {
+                margin-left: 19%;
+                font-size: 182px;
+            }
+
+            .fp-part-2 {
+                margin-top: -12%;
+                font-size: 346px;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1600px) {
+    .fp-sec-hero-movement {
+        .fp-heading {
+            margin-bottom: 3%;
+            .fp-part-1 {
+                font-size: 260px;
+            }
+
+            .fp-part-2 {
+                font-size: 460px;
+            }
+        }
+    }
+}

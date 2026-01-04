@@ -1,0 +1,452 @@
+.fp-btn {
+    position: relative;
+    display: inline-block;
+    padding: 20px 54px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 32px;
+    text-align: center;
+    text-decoration: none;
+    -webkit-transition: 500ms cubic-bezier(0.25, 1, 0.5, 1);
+            transition: 500ms cubic-bezier(0.25, 1, 0.5, 1);
+
+    &:focus {
+        outline: 0;
+    }
+
+    &:hover {
+        text-decoration: none;
+    }
+}
+
+.fp-btn-outline-1 {
+    border: 1px solid #585858;
+    
+    span {
+        position: relative;
+        z-index: 2;
+    }
+
+   .fp-border {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        fill: none;
+        stroke: #000;
+        stroke-width: 2;
+        stroke-dasharray: 900;
+        stroke-dashoffset: 900;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    // &::before {
+    //     content: "";
+    //     position: absolute;
+    //     top: 0;
+    //     right: 0;
+    //     padding-left: 2px;
+    //     width: 100%;
+    //     height: 100%;
+    //     border-top: 2px solid #333;
+    //     border-left: 2px solid #333;
+    //     border-radius: 32px;
+    //     visibility: hidden;
+    // }
+
+    // &::after {
+    //     content: "";
+    //     position: absolute;
+    //     bottom: 0;
+    //     padding-right: 2px;
+    //     left: 0;
+    //     width: 100%;
+    //     height: 100%;
+    //     border-bottom: 2px solid #333;
+    //     border-right: 2px solid #333;
+    //     border-radius: 32px;
+    //     visibility: hidden;
+    // }
+
+
+    &:hover:before {
+        animation: topleft 0.5s ease-in-out forwards;
+    }
+
+    &:hover:after {
+        animation: bottomright 0.5s ease-in-out forwards;
+    }
+
+    &.active:before {
+        animation: revtopleft 0.5s ease-in-out forwards;
+    }
+
+    &.active:after {
+        animation: revbottomright 0.5s ease-in-out forwards;
+    }
+
+    &.active:before,
+    &.active:after {
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+    }
+
+    &.temp:before,
+    &.temp:after {
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+    }
+}
+
+.fp-btn-outline-2 {
+    border: 1px solid #dbcbb6;
+}
+
+.fp-btn-outline-3 {
+    border: 1px solid #585858;
+}
+
+
+@keyframes bottomright {
+    0% {
+        width: 0;
+        height: 0;
+        padding-top: 0;
+        visibility: visible;
+    }
+    25% {
+        width: 100%;
+        height: 0;
+        padding-top: 0;
+        visibility: visible;
+    }
+    50% {
+        height: 100%;
+        width: 100%;
+        visibility: visible;
+    }
+    75% {
+        visibility: visible;
+    }
+    100% {
+        visibility: visible;
+  }
+}
+
+@keyframes revbottomright {
+    0% {
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+    }
+    25% {
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+    }
+    50% {
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+    }
+    75% {
+        width: 100%;
+        height: 0;
+        padding-top: 0;
+        visibility: visible;
+    }
+    100% {
+        width: 0;
+        height: 0;
+        padding-top: 0;
+        visibility: hidden;
+    }
+}
+
+@keyframes topleft {
+    0% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+    25% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+    50% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+    75% {
+        width: 100%;
+        height: 0;
+        padding-bottom: 0;
+        visibility: visible;
+    }
+    100% {
+        width: 100%;
+        height: 100%;
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+@keyframes revtopleft {
+    0% {
+        width: 100%;
+        height: 100%;
+        opacity: 1;
+        visibility: visible;
+    }
+    25% {
+        width: 100%;
+        height: 0;
+        padding-bottom: 0;
+        visibility: visible;
+    }
+    50% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+    75% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+    100% {
+        width: 0;
+        height: 0;
+        padding-bottom: 0;
+        visibility: hidden;
+    }
+}
+
+.fp-btn-filled-1 {
+    background: #774075;
+    color: #fff;
+
+    &:hover {
+        background: #8c4c8a;
+    }
+}
+
+.fp-btn-filled-2 {
+    background: #fff;
+    color: #774075;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.fp-btn-filled-3 {
+    background: #CBD9E4;
+    color: #2A2C2E;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.fp-btn-blurred-1 {
+    padding: 20px 42px;
+    backdrop-filter: blur(30px);
+    background-color: rgba(232, 216, 203, 0.1);
+    color: #fff;
+
+    &:hover {
+        background-color: rgba(232, 216, 203, 0.3);
+    }
+}
+
+.fp-btn-blurred-2 {
+    padding: 20px 42px;
+    backdrop-filter: blur(30px);
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.3);
+    }
+}
+
+.fp-btn-higher-1 {
+    padding: 14px 32px;
+}
+
+.fp-btn-filled-2 {
+    background: #FFF;
+    color: #000;
+}
+
+.fp-btn-watch-video {
+    padding: 21px 30px;
+    display: inline-flex;
+    column-gap: 13px;
+}
+
+.fp-btn-download {
+    padding: 17px 36px 17px 26px;
+    display: inline-flex;
+    align-items: center;
+    column-gap: 7px;
+    svg {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+.fp-btn-share {
+    display: inline-flex;
+    padding: 10px 22px;
+    border: 1px solid #ADADAD;
+    font-size: 13px;
+    font-weight: 500;
+    color: #15191A;
+    border-radius: 32px;
+
+    img {
+        margin-left: 10px;
+    }
+}
+
+.fp-btn-smaller-1 {
+    padding: 12px 24px;
+}
+
+.fp-btn-wider-1 {
+    padding: 16px 40px;
+}
+
+.fp-btn-share-wrap {
+    position: relative;
+}
+
+.fp-btn-tight {
+    padding: 15px 36px;
+}
+
+.fp-btn-tight-2 {
+    padding: 13px 28px;
+    font-size: 13px;
+}
+
+.fp-link-readmore {
+    display: flex;
+    font-size: 13px;
+    font-weight: 600;
+    img {
+        margin-left: 5px;
+    }
+}
+
+.elementor {
+    .fp-link-readmore {
+        img {
+            max-width: 11px;
+        }
+    }
+}
+
+.fp-link-back {
+    transition: 500ms cubic-bezier(0.25, 1, 0.5, 1);
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.fp-btn-arrow {
+	display: flex;
+	align-items: center;
+	width: 50px;
+	height: 50px;
+	border: 1px solid #707070;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: width 0.35s ease, border-radius 0.35s ease;
+	position: relative;
+
+	.fp-arrow {
+		width: 15px;
+		height: 15px;
+		border-top: 1px solid #15191A;
+		border-left: 1px solid #15191A;
+		transform: rotate(-45deg);
+		transition: margin 0.35s ease, transform 0.35s ease;
+
+		&::after {
+			content: "";
+			display: block;
+			position: absolute;
+			width: 1px;
+			height: 20px;
+			background-color: #000;
+			transform: rotate(-45deg) translate(6.7px, 3.5px);
+			transition: height 0.35s ease, transform 0.35s ease;
+		}
+	}
+
+	&:hover {
+		width: 90px;
+		border-radius: 25px;
+
+		.fp-arrow::after {
+			height: 50px;
+			transform: rotate(-45deg) translate(17px, 7px);
+		}
+
+		&.fp-prev .fp-arrow {
+			margin-left: 22px;
+		}
+
+		&.fp-next .fp-arrow {
+			margin-right: 22px;
+		}
+	}
+
+	&.fp-prev {
+		.fp-arrow {
+			margin-left: 15px;
+		}
+	}
+
+	&.fp-next {
+		justify-content: flex-end;
+
+		.fp-arrow {
+			margin-right: 15px;
+			transform: rotate(135deg);
+		}
+	}
+}
+
+@media screen and (max-width: 992px) {
+    .fp-btn {
+        padding: 20px 44px;
+    }
+
+    .fp-btn-share {
+        padding: 12px 28px;
+    }
+
+    .fp-btn-smaller-1 {
+        padding: 16px 28px;
+    }
+
+    .fp-btn-tight-2 {
+        padding: 13px 28px;
+    }
+}

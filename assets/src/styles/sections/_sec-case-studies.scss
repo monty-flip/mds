@@ -1,0 +1,49 @@
+.fp-sec-case-studies {
+    background: transparent linear-gradient(180deg, #F9F5F5 0%, #EBF0FD 100%) 0% 0% no-repeat padding-box;
+}
+
+.fp-loop-case-studies {
+    .item {
+        margin-bottom: 13px;
+        padding: 8px;
+        background: #fff;
+        border-radius: 13px;
+        cursor: pointer;
+        transition: all 0.4s;
+
+        &.active, &:hover {
+            box-shadow: 0px 0px 30px rgba(119, 64, 117, 0.4);
+        }
+
+        .fp-mask {
+            width: 72px;
+            height: 72px;
+            img {
+                border-radius: 10px;
+            }
+        }
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fp-item-content {
+    transition: opacity 1.5s ease-out;
+}
+
+.fp-item-content.animating {
+    animation: fadeInUp 1.5s ease-out forwards;
+}
+
+.fp-company-1 {
+    max-width: 100px;
+}

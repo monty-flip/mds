@@ -1,0 +1,114 @@
+.fp-sec-hero-about {
+    .fp-inner {
+        height: 500px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .fp-heading {
+        font-size: 90px;
+        line-height: 1;
+        color: #585858;
+        transition: color 600ms cubic-bezier(0.25, 1, 0.5, 1);
+
+        .fp-part-2 {
+            margin-top: -10px;
+        }
+    }
+
+    .fp-mask {
+        position: absolute;
+        bottom: 0;
+        z-index: 3;
+        img {
+            max-width: 300px;
+        }
+    }
+
+    .fp-btn {
+        position: absolute;
+        bottom: 40px;
+        z-index: 3;
+
+        &:first-of-type {
+            left: 4%;
+        }
+
+        &:last-of-type {
+            right: 4%;
+        }
+
+        &.fp-btn-outline-3 {
+            &.is-active, &[aria-pressed="true"] {
+                background: #585858;
+                color: #fff;
+            }
+        }
+
+        &.fp-btn-outline-2 {
+            &.is-active, &[aria-pressed="true"] {
+                background: #dbcbb6;
+            }
+        }
+    }
+
+    &.is-work {
+        .fp-heading {
+            color: #dbcbb6;
+        }
+    }
+}
+
+@media screen and (min-width: 734px) {
+    .fp-sec-hero-about {
+        .fp-inner {
+            height: 700px;
+        }
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-sec-hero-about {
+
+        .fp-heading {
+            margin-top: -10%;
+            font-size: 120px;
+
+            .fp-part-2 {
+                margin-top: -60px;
+            }
+        }
+
+        .fp-mask {
+            img {
+                max-width: 450px;
+            }
+        }
+
+
+        .fp-btn {
+            &:first-of-type {
+                left: 10%;
+            }
+
+            &:last-of-type {
+                right: 10%;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1068px) {
+    .fp-sec-hero-about {
+        .fp-inner {
+            height: 100vh;
+        }
+
+        .fp-heading {
+            font-size: 275px;
+        }
+    }
+}

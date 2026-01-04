@@ -1,0 +1,24 @@
+ul.fp-card-set-documents {
+    .item {
+        padding: 40px 30px 25px 25px;
+        background: #cbd9e4;
+        border-radius: 10px;
+
+        .fp-content {
+            max-width: 300px;
+        }
+    }
+}
+
+@media screen and (min-width: 992px) {
+    ul.fp-card-set-documents {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 20px;
+        width: 100%;
+
+        .item {
+             padding: 40px 30px 25px 35px;
+        }
+    }
+}

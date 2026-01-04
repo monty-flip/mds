@@ -1,0 +1,60 @@
+// @import "sec-meet-melissa.scss";
+@import "sec-quote-1.scss";
+@import "sec-cta-1.scss";
+@import "sec-cta-2.scss";
+@import "sec-documents.scss";
+
+@import "sec-hero-home.scss";
+@import "sec-hero-about.scss";
+
+@import "sec-whats-new.scss";
+@import "sec-personal-brand-overview.scss";
+@import "sec-about-me.scss";
+@import "sec-case-studies.scss";
+@import "sec-upcoming-event.scss";
+@import "sec-resources.scss";
+@import "sec-brand-portfolio.scss";
+@import "sec-hero-movement.scss";
+@import "sec-hero-collaborate.scss";
+@import "sec-hero-lead-well.scss";
+@import "sec-tests.scss";
+@import "sec-video.scss";
+@import "sec-book-parent.scss";
+
+.fp-sec-logos-1 {
+    background: rgba(243, 231, 215, 0.23);
+    overflow: hidden;
+
+    .fp-logos-wrap {
+        // width: 88%;
+        overflow: hidden;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .fp-sec-community-members {
+        // overflow: hidden;
+
+        .fp-logos-wrap {
+            .fp-logos {
+                display: grid;
+                column-gap: 20px;
+                grid-auto-flow: column;
+                grid-auto-columns: 1fr;
+                align-items: center;
+            }
+        }
+    }
+
+    .fp-scroll-container-mob {
+        position: relative; 
+        overflow-x: scroll;
+        scrollbar-width: none;
+        scroll-snap-type: x mandatory;
+
+        .item {
+            scroll-snap-align: start;
+            width: 100px;
+        }
+    }
+}

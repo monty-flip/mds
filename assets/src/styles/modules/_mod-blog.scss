@@ -1,0 +1,75 @@
+ul.fp-loop-list-blog-1 {
+    .item {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 280px;
+        margin-bottom: 15px;
+        color: #fff;
+
+        .fp-mask {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .fp-overlay {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.01);
+            background: linear-gradient(182deg, rgba(255, 255, 255, 0.01) 0%, rgba(255, 255, 255, 0.1) 30%, rgba(193, 92, 118, 0.25) 70%, rgba(193, 92, 118, 1) 100%);
+            transition: height 500ms cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .fp-meta {
+            max-width: 500px;
+            margin-top: auto;
+            padding: 30px;
+        }
+    }
+}
+
+.fp-mod-related-posts {
+    header {
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #b6b6b6;
+
+        .fp-title-2 {
+            padding-left: 15px;
+        }
+    }
+}
+
+@media screen and (min-width: 734px) { 
+    ul.fp-loop-list-blog-1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 20px;
+        
+        .item {
+            margin-bottom: 0;
+            height: 450px;
+
+            .fp-meta {
+                padding: 40px 50px;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1068px) { 
+    ul.fp-loop-list-blog-1 {
+        .item {
+            &:hover {
+                .fp-overlay {
+                    height: 170%;
+                }
+            }
+        }
+    }
+}

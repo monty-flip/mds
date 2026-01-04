@@ -1,0 +1,113 @@
+.fp-loop-videos-1 {
+    display: flex;
+    column-gap: 14px;
+    .item {
+        .fp-mask,
+        .fp-mask a {
+            width: 320px;
+            height: 240px;
+        }
+    }
+}
+
+.fp-loop-videos-2 {
+    .fp-overlay {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        background: rgba(255,255, 255, 0.8);
+    }
+    .fp-meta {
+        position: absolute;
+        bottom: 50px;
+        left: 45px;
+    }
+}
+
+// .fp-loop-videos-2 {
+//     .item {
+//         .fp-video-container {
+//             position: relative;
+//             width: 100%;
+//             overflow: hidden;
+//             max-width: 1800px;
+//         }
+//     }
+// }
+
+// .fp-video-container {
+//     position: relative;
+//     width: 100%;
+//     overflow: hidden;
+//     max-width: 1800px;
+
+//     .fp-video-wrapper {
+//         position: relative;
+//         width: 100%;
+
+//         video {
+//             display: block;
+//             height: 100%;
+//             width: 100%;
+//             top: 0;
+//             position: absolute;
+//             object-fit: cover;
+//         }
+//     }
+// }
+
+// .fp-loop-videos-2 {
+//     .fp-card {
+//         position: relative;
+//         width: 320px;
+//         height: 240px;
+//         border-radius: 20px;
+//         overflow: hidden;
+//     }
+// }
+
+@media screen and (min-width: 734px) {
+    .fp-loop-videos-3 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 15px;
+        row-gap: 30px;
+
+        .fp-meta {
+            padding-left: 15px;
+        }
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .fp-loop-videos-1 {
+        display: flex;
+        column-gap: 14px;
+        .item {
+            .fp-mask,
+            .fp-mask a {
+                width: 640px;
+                height: 400px;
+            }
+        }
+    }
+
+    .fp-loop-videos-2 {
+        .item {
+            .fp-mask,
+            .fp-mask a {
+                width: 960px;
+                height: 540px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 992px) {
+    ul.fp-loop-videos-3 {
+        .item {
+            margin-bottom: 30px;
+        }
+    }
+}
